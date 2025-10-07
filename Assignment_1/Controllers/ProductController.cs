@@ -9,9 +9,9 @@ namespace Assignment_1.Controllers
     {
         private static List<Product> products = new List<Product>
         {
-            new Product { Id = 1, Name = "SoftDrinks", Price = 75 },
-            new Product { Id = 2, Name = "Chocolate", Price = 50 },
-            new Product { Id = 3, Name = "Biryani", Price = 160 }
+            new Product { Id = 101, Name = "Transistor", Price = 75 },
+            new Product { Id = 102, Name = "Capacitor", Price = 50 },
+            new Product { Id = 103, Name = "Resistor", Price = 160 }
         };
 
         public IActionResult DisplayAllProducts()
